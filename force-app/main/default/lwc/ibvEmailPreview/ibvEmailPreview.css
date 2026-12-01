@@ -1,0 +1,38 @@
+.preview {
+    border: 1px solid #c9c9c9;
+    border-radius: 0.25rem;
+    background: #fff;
+    color: #181818;
+    overflow: hidden;
+}
+
+.subject-row {
+    display: grid;
+    grid-template-columns: 5rem minmax(0, 1fr);
+    gap: 0.75rem;
+    padding: 0.875rem 1rem;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.label {
+    color: #5c5c5c;
+    font-weight: 600;
+}
+
+.subject {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.body-frame {
+    padding: 1.25rem 1rem;
+    min-height: 8rem;
+}
+
+.read-only-note {
+    margin: 0;
+    padding: 0.625rem 1rem;
+    border-top: 1px solid #e5e5e5;
+    color: #5c5c5c;
+    font-size: 0.75rem;
+}

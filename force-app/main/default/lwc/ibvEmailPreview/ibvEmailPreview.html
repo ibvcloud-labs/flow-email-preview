@@ -1,0 +1,28 @@
+<template>
+    <section class="preview" aria-label="Email preview">
+        <div class="subject-row">
+            <span class="label">Subject</span>
+            <span class="subject">{displaySubject}</span>
+        </div>
+        <div class="body-frame">
+            <lightning-formatted-rich-text
+                value={htmlBody}
+                class="body"
+                disable-linkify
+            ></lightning-formatted-rich-text>
+        </div>
+        <p class="read-only-note">This component previews the email. It does not send it.</p>
+    </section>
+
+    <lightning-input
+        lwc:if={requireConfirmation}
+        class="slds-m-top_medium"
+        type="checkbox"
+        label="I have reviewed this email preview"
+        checked={confirmed}
+        onchange={handleConfirmationChange}
+    ></lightning-input>
+    <div lwc:if={displayError} class="slds-text-color_error slds-m-top_x-small" role="alert">
+        <lightning-formatted-rich-text value={displayError} disable-linkify></lightning-formatted-rich-text>
+    </div>
+</template>
